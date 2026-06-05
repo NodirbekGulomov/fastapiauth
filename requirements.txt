@@ -1,0 +1,6 @@
+uvicorn
+pydantic
+sqlalchemy
+python-jose
+pydantic-settings
+passlib
